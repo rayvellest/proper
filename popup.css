@@ -1,0 +1,21 @@
+:root { color-scheme: light; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #202b27; background: #f6f7f2; }
+* { box-sizing: border-box; }
+body { width: 330px; margin: 0; padding: 26px 24px 22px; }
+header { display: flex; align-items: center; gap: 9px; font-size: 10px; font-weight: 750; letter-spacing: 1.5px; }
+.mark { display: grid; place-items: center; width: 27px; height: 27px; border-radius: 9px; background: #24684c; color: white; font-size: 12px; }
+h1 { margin: 27px 0 10px; font-size: 29px; line-height: 1.15; letter-spacing: -1.1px; }
+.intro { color: #66726b; font-size: 13px; margin: 0 0 26px; }
+.setting { display: flex; align-items: center; gap: 12px; padding: 17px 15px; background: white; border: 1px solid #dfe5db; border-radius: 14px; cursor: pointer; }
+.setting > span:first-child { flex: 1; }
+strong { display: block; font-size: 14px; }
+small { display: block; margin-top: 5px; font-size: 11px; color: #66726b; }
+input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.switch { width: 42px; height: 25px; padding: 3px; border-radius: 20px; background: #a9b0a9; transition: background 150ms; }
+.switch::before { content: ""; display: block; height: 19px; width: 19px; border-radius: 50%; background: white; box-shadow: 0 1px 3px #0002; transition: transform 150ms; }
+input:checked + .switch { background: #24684c; }
+input:checked + .switch::before { transform: translateX(17px); }
+input:focus-visible + .switch { outline: 3px solid #87b9a1; outline-offset: 3px; }
+input:disabled + .switch { opacity: .5; }
+footer { margin-top: 24px; color: #7b847e; font-size: 11px; line-height: 1.7; }
+#error { font-size: 12px; color: #a02a25; }
+@media (prefers-reduced-motion: reduce) { .switch, .switch::before { transition: none; } }

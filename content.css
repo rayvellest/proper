@@ -1,0 +1,30 @@
+/* CSS automatically applies to newly loaded cards, without scanning the page. */
+html[data-better-youtube-no-shorts] :is(
+  ytd-reel-shelf-renderer,
+  ytd-reel-item-renderer,
+  ytd-shorts,
+  ytd-shorts-lockup-view-model,
+  yt-shorts-lockup-view-model,
+  ytm-reel-shelf-renderer,
+  ytm-shorts-lockup-view-model,
+  ytm-shorts-lockup-view-model-v2,
+  ytm-shorts-shelf-renderer
+),
+html[data-better-youtube-no-shorts] :is(
+  ytd-rich-section-renderer,
+  ytd-rich-shelf-renderer
+):has(:is(ytd-reel-shelf-renderer, yt-shorts-lockup-view-model, ytd-shorts-lockup-view-model)),
+html[data-better-youtube-no-shorts] :is(
+  ytd-rich-item-renderer,
+  ytd-video-renderer,
+  ytd-grid-video-renderer,
+  ytd-compact-video-renderer,
+  yt-lockup-view-model,
+  ytd-guide-entry-renderer,
+  ytd-mini-guide-entry-renderer,
+  ytm-video-with-context-renderer,
+  ytm-pivot-bar-item-renderer
+):has(a:is([href="/shorts"], [href^="/shorts/"], [href^="https://www.youtube.com/shorts/"])),
+html[data-better-youtube-no-shorts] a:is([href="/shorts"], [href^="/shorts/"], [href^="https://www.youtube.com/shorts/"]) {
+  display: none !important;
+}

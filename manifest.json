@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Proper",
+  "version": "1.0.0",
+  "description": "Hide YouTube Shorts and redirect Shorts pages. A quieter YouTube, with one toggle.",
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "Proper",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [{
+    "matches": ["https://www.youtube.com/*", "https://m.youtube.com/*", "https://youtube.com/*"],
+    "js": ["content.js"],
+    "css": ["content.css"],
+    "run_at": "document_start"
+  }]
+}
